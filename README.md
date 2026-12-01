@@ -26,4 +26,4 @@ Datasets are the IBM Skills Network course datasets referenced in each notebook.
 
 ## Semester project portfolio
 
-[Read the portfolio](docs/index.md) for the Class D, Team 05 study of Macao tourism and hotel accommodation recovery. [Explore the reproducible analysis, data and figures](data-science-project/README.md).
+[Visit Yang Ruoxi’s portfolio](https://yangruoxi321.github.io/data-science-portfolio/) for the Class D, Team 05 study of Macao tourism and hotel accommodation recovery. [Explore the reproducible analysis, data and figures](data-science-project/README.md).
