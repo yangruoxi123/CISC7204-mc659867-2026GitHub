@@ -12,11 +12,13 @@ The team’s semester project examines 108 months from January 2017 to December 
 
 Same-day trips rose from 20,773,482 to 23,524,943 (+13.25%). Overnight trips fell from 18,632,699 to 16,544,417 (−11.21%). Same-day trips therefore increased from 52.7% to 58.7% of all arrivals. DSEC counts visits, so a person who enters Macao several times can appear more than once.
 
-## Accommodation
+## Fewer overnight trips, more hotel check-ins
 
 ![Annual hotel guest registrations rose from 14.10 to 14.56 million, while official annual room occupancy fell from 90.8% to 89.4%.](figures/accommodation.png)
 
-Hotel guest registrations rose by 457,450 (+3.24%). The official annual guest-room occupancy rate fell by 1.4 percentage points. Registrations count guests checking in, whereas occupancy measures how much of the available room capacity was used. Changes in capacity and length of stay can affect this comparison. These two annual observations cannot establish the cause of the occupancy change.
+From 2019 to 2025, overnight visitor trips fell by 2,088,282 (−11.21%) and hotel guest registrations rose by 457,450 (+3.24%). The first series counts visitor trips that include a night in Macao. The second counts guest check-ins at hotels. These two annual observations show the size of the changes but cannot establish why the two measures moved in opposite directions.
+
+The official annual guest-room occupancy rate fell from 90.8% to 89.4%, a decline of 1.4 percentage points.
 
 ## Methods and inputs
 

@@ -56,7 +56,8 @@ def finish(figure, filename):
 
 
 def visitor_figure(annual):
-    figure = new_figure("Who visited Macao?", "Annual visitor trips, millions")
+    figure = new_figure("Same-day and overnight trips to Macao",
+                        "Annual visitor trips in 2019 and 2025, millions")
     axis = figure.add_axes([.13, .23, .78, .45])
     for year, y in zip(YEARS, [1, 0]):
         left = 0
