@@ -23,3 +23,7 @@ Each notebook reads the CSV file stored in the same folder. Open the notebook in
 Environment used: Python 3.13, pandas 2.3.3, scikit-learn 1.7.2, NumPy, Matplotlib, Seaborn, SciPy.
 
 Datasets are the IBM Skills Network course datasets referenced in each notebook.
+
+## Semester project portfolio
+
+[Read the portfolio](docs/index.md) for the Class D, Team 05 study of Macao tourism and hotel accommodation recovery. [Explore the reproducible analysis, data and figures](data-science-project/README.md).
