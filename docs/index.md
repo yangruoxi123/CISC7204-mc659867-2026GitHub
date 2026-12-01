@@ -19,13 +19,13 @@ title: Yang Ruoxi | Data Science Portfolio
   <p>In 2025, Macao recorded 40.07 million visitor arrivals, slightly above the 39.41 million recorded in 2019. An extra 2.75 million same-day trips offset a loss of 2.09 million overnight trips. The composition of tourism had changed even as the total recovered.</p>
   <figure>
     <img src="images/visitor-trips.png" alt="Stacked bars comparing annual arrivals. Same-day trips rose from 20.77 to 23.52 million while overnight trips fell from 18.63 to 16.54 million.">
-    <figcaption>Same-day visits rose from 52.7% to 58.7% of all arrivals. Each arrival counts one trip, so a repeat visitor can appear more than once.</figcaption>
+    <figcaption>From 2019 to 2025, same-day trips rose 13.25% and overnight trips fell 11.21%. The same-day share increased from 52.7% to 58.7%. A repeat visitor counts once per trip. <a class="enlarge" href="images/visitor-trips.png">View the visitor chart at full size</a></figcaption>
   </figure>
   <h3>Hotels tell a different part of the story</h3>
   <p>Hotel guest registrations increased by 3.24%. Yet the share of available room capacity occupied fell from 90.8% to 89.4%, a drop of 1.4 percentage points. More check-ins can coexist with lower occupancy because room supply and the length of each stay also matter.</p>
   <figure>
     <img src="images/accommodation.png" alt="Hotel registrations rose from 14.10 to 14.56 million. The official annual guest-room occupancy rate fell from 90.8 to 89.4 percent.">
-    <figcaption>The panels use different units: registrations are counts, while occupancy is a rate. The two annual observations alone cannot tell us why occupancy changed.</figcaption>
+    <figcaption>Between 2019 and 2025, registrations rose from 14.10 to 14.56 million and room occupancy fell from 90.8% to 89.4%. The two annual observations alone cannot tell us why occupancy changed. <a class="enlarge" href="images/accommodation.png">View the hotel chart at full size</a></figcaption>
   </figure>
   <div class="details">
     <section><h3>My contribution</h3><p>I created the team’s data checklist, reviewed calculations, and checked consistency across the analysis. A check readers can repeat here is to add same-day and overnight trips for each year. The sum should match the published total.</p></section>
