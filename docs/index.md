@@ -28,7 +28,7 @@ title: Yang Ruoxi | Data Science Portfolio
     <figcaption>Between 2019 and 2025, registrations rose from 14.10 to 14.56 million and room occupancy fell from 90.8% to 89.4%. The two annual observations alone cannot tell us why occupancy changed. <a class="enlarge" href="images/accommodation.png">View the hotel chart at full size</a></figcaption>
   </figure>
   <div class="details">
-    <section><h3>My contribution</h3><p>I created the team’s data checklist, reviewed calculations, and checked consistency across the analysis. A check readers can repeat here is to add same-day and overnight trips for each year. The sum should match the published total.</p></section>
+    <section><h3>My contribution</h3><p>As Team 05’s quality reviewer, I created our data comparability checklist and reviewed the calculations behind our charts. You can repeat one of the checks using the 2025 figures. Macao recorded 23,524,943 same-day trips and 16,544,417 overnight trips. Together they add up to 40,069,360 arrivals, matching the total published by Macao’s Statistics and Census Service. <a href="https://github.com/yangruoxi123/CISC7204-mc659867-2026GitHub/blob/main/data-science-project/data/annual_endpoints.csv">See the annual figures</a>.</p></section>
     <section><h3>Methods and status</h3><p>Our team compared 108 months of official statistics across 2017–2019, 2020–2022 and 2023–2025. This portfolio reproduces the separate 2019-to-2025 annual comparison. That analysis is complete. The team’s November 2026 presentation listed final report integration as ongoing.</p></section>
   </div>
   <a class="action" href="https://github.com/yangruoxi123/CISC7204-mc659867-2026GitHub/tree/main/data-science-project">Explore the project code and data</a>
